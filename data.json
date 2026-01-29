@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Intern",
+    "company": "TCS",
+    "location": "Delhi",
+    "jobType": "internship",
+    "salary": "15000",
+    "skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "Infosys",
+    "location": "Noida",
+    "jobType": "full-time",
+    "salary": "40000",
+    "skills": ["Node.js", "Express", "MongoDB"]
+  },
+  {
+    "id": 3,
+    "title": "MERN Stack Developer",
+    "company": "Wipro",
+    "location": "Gurgaon",
+    "jobType": "full-time",
+    "salary": "55000",
+    "skills": ["MongoDB", "Express", "React", "Node.js"]
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Designer",
+    "company": "Zomato",
+    "location": "Remote",
+    "jobType": "remote",
+    "salary": "30000",
+    "skills": ["Figma", "Wireframe", "Prototyping"]
+  },
+  {
+    "id": 5,
+    "title": "JavaScript Developer",
+    "company": "Paytm",
+    "location": "Delhi",
+    "jobType": "full-time",
+    "salary": "45000",
+    "skills": ["JavaScript", "ES6", "API", "Git"]
+  }
+]

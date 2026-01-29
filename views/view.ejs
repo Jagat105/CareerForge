@@ -1,0 +1,57 @@
+<%- include("includes/head.ejs")%>
+<body class="view-page">
+
+  <header>
+    <h1>Job Details</h1>
+
+    <nav>
+      <a href="/jobs">← Back to Jobs</a>
+      <span> | </span>
+      <a href="/jobs/new">Add New Job</a>
+    </nav>
+
+    <hr />
+  </header>
+
+  <main>
+
+    <article>
+
+      <h2><%= job.title %></h2>
+
+      <p><strong>Company:</strong> <%= job.company %></p>
+      <p><strong>Location:</strong> <%= job.location %></p>
+      <p><strong>Job Type:</strong> <%= job.jobType %></p>
+      <p><strong>Salary:</strong> ₹<%= job.salary %></p>
+
+      <section>
+        <h3>Skills Required</h3>
+        <ul>
+            <% if(job.skills && job.skills.length){ %>
+                <% for(let skill of job.skills) { %>
+                    <li><%= skill %></li> 
+                <% } %>
+            <% }  else { %>
+                <li>No skills mentioned</li> 
+            <% } %>
+        </ul>
+      </section>
+
+      <section>
+        <a href="/jobs">All Jobs</a>
+        <span> | </span>
+        <a href="/jobs/<%= job.id %>edit">Edit Job</a>
+
+        <form action="/jobs/<%= job.id %>?_method=DELETE" method="POST" style="display:inline">
+          <button type="submit">Delete</button>
+        </form>
+      </section>
+
+    </article>
+
+  </main>
+
+  <%- include("includes/footer.ejs") %>
+
+</body>
+</html>

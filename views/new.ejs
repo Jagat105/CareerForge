@@ -1,0 +1,65 @@
+<%- include("includes/head.ejs")%>
+<body class="form-page">
+
+  <header>
+    <h1>Add New Job</h1>
+
+    <nav>
+      <a href="/jobs">All Jobs</a>
+      <span> | </span>
+      <a href="/jobs/new">Add Job</a>
+    </nav>
+
+    <hr />
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Create New Job</h2>
+
+      <form action="/jobs" method="POST">
+
+        <div>
+          <label for="title">Job Title</label>
+          <input type="text" id="title" name="title" placeholder="Frontend Intern" />
+        </div>
+
+        <div>
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" placeholder="TCS" />
+        </div>
+
+        <div>
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="Delhi" />
+        </div>
+
+        <div>
+          <label for="jobType">Job Type</label>
+          <input type="text" id="jobType" name="jobType" placeholder="internship / full-time / remote" />
+        </div>
+
+        <div>
+          <label for="salary">Salary</label>
+          <input type="text" id="salary" name="salary" placeholder="15000" />
+        </div>
+
+        <div>
+          <label for="skills">Skills (comma separated)</label>
+          <input type="text" id="skills" name="skills" placeholder="HTML, CSS, JavaScript" />
+        </div>
+
+        <div>
+          <button type="submit">Create Job</button>
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <%- include("includes/footer.ejs") %>
+
+</body>
+</html>

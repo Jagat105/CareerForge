@@ -1,0 +1,259 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f172a; 
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/*HEADER */
+header {
+  padding: 20px;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+nav a {
+  color: #94a3b8;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* MAIN */
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* JOB CARD */
+article {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+article h3,
+article h2 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+article p {
+  color: #cbd5f5;
+  margin-bottom: 5px;
+}
+
+/* SKILLS */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+article ul li {
+  display: inline-block;
+  background: #1e293b;
+  color: #38bdf8;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 5px 5px 0 0;
+}
+
+/* BUTTONS & LINKS */
+a {
+  color: #38bdf8;
+}
+
+button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #dc2626;
+}
+
+/* FORM */
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 6px;
+  color: #e5e7eb;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #1e293b;
+  color: #64748b;
+  margin-top: 40px;
+}
+
+
+/* PAGE SPECIFIC STYLES */
+
+/* Jobs page */
+.jobs-page article {
+  border-left: 4px solid #38bdf8;
+}
+
+/* View page */
+.view-page article {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Forms (new + edit) */
+.form-page form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.form-page label {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+
+/* STICKY HEADER */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+main {
+  padding-top: 10px;
+}
+
+
+/* RESPONSIVE */
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+
+  header {
+    padding: 16px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  article {
+    padding: 16px;
+  }
+
+  article h3,
+  article h2 {
+    font-size: 18px;
+  }
+
+  article p {
+    font-size: 14px;
+  }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+
+  header {
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  main {
+    padding: 14px;
+  }
+
+  article {
+    padding: 14px;
+  }
+
+  article h3,
+  article h2 {
+    font-size: 17px;
+  }
+
+  article p {
+    font-size: 13px;
+  }
+
+  /* Skills wrap nicely */
+  article ul li {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  /* Buttons stack */
+  article div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  article div a,
+  article div button {
+    width: 100%;
+    text-align: center;
+  }
+
+  button {
+    padding: 10px;
+  }
+}

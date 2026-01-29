@@ -1,0 +1,68 @@
+<%- include("includes/head.ejs") %>
+
+<body class="job-page">
+
+  <header>
+    <h1>Jobs Dashboard</h1>
+
+    <nav>
+      <a href="/jobs">All Jobs</a>
+      <span> | </span>
+      <a href="/jobs/new">Add Job</a>
+    </nav>
+
+    <hr />
+  </header>
+
+  <main>
+
+    <section>
+      <h2>All Jobs</h2>
+      <p>Total Jobs: <%= jobs.length %></p>
+    </section>
+
+    <section>
+      <ul>
+        <% jobs.forEach((job) => { %>
+          <li>
+            <article>
+
+              <h3><%= job.title %></h3>
+
+              <p>Company: <%= job.company %></p>
+              <p>Location: <%= job.location %></p>
+              <p>Job Type: <%= job.jobType %></p>
+              <p>Salary: <%= job.salary %></p>
+
+              <h4>Skills Required</h4>
+              <ul>
+                <% for (let skill of job.skills) { %>
+                  <li><%= skill %></li>
+                <% } %>
+              </ul>
+
+              <div>
+                <a href="/jobs/<%= job.id %>">View</a>
+                <span> | </span>
+                <a href="/jobs/<%= job.id %>/edit">Edit</a>
+
+                <form
+                  action="/jobs/<%= job.id %>?_method=DELETE"
+                  method="POST"
+                >
+                  <button type="submit">Delete</button>
+                </form>
+              </div>
+
+            </article>
+          </li>
+        <% }) %>
+      </ul>
+    </section>
+
+  </main>
+
+  <%- include("includes/footer.ejs") %>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<%- include("includes/head.ejs")%>
+<body class="form-page">
+
+  <header>
+    <h1>Edit Job</h1>
+
+    <nav>
+      <a href="/jobs">← Back to Jobs</a>
+      <span> | </span>
+      <a href="/jobs/<%= job.id %>">View Job</a>
+    </nav>
+
+    <hr />
+  </header>
+
+  <main>
+
+    <form action="/jobs/<%= job.id %>?_method=PATCH" method="POST">
+
+      <div>
+        <label>Job Title</label><br />
+        <input type="text" name="title" value="<%= job.title %>" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label>Company</label><br />
+        <input type="text" name="company" value="<%= job.company %>" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label>Location</label><br />
+        <input type="text" name="location" value="<%= job.location %>" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label>Job Type</label><br />
+        <input type="text" name="jobType" value="<%= job.jobType %>" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label>Salary</label><br />
+        <input type="number" name="salary" value="<%= job.salary %>" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label>Skills (comma separated)</label><br />
+        <input type="text" name="skills" value="<%= job.skills.join(",") %>" required/>
+      </div>
+
+      <br />
+
+      <button type="submit">Update Job</button>
+
+    </form>
+
+  </main>
+
+  <%- include("includes/footer.ejs") %>
+
+</body>
+</html>
